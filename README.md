@@ -6,7 +6,7 @@ Public open-source release mirror for **Drone** built-in local System-1 decision
 
 ### `laya-zh-en-v1` (Clean-Open Bilingual ONNX Decision Model)
 - **Model**: `drone-laya-zh-en-v1` (`clean-open` tier, 58,724 pruned bilingual vocabulary, FP16 external-data ONNX, **zero private/personal data**).
-- **Primary Hub**: `https://huggingface.co/Gyoungwe/drone-laya-zh-en-onnx` (with `hf-mirror.com` fallback; this GitHub Release serves as the tertiary mirror).
+- **Primary Hub**: `https://huggingface.co/YoungweGao/drone-laya-zh-en-onnx` (with `hf-mirror.com` fallback; this GitHub Release serves as the tertiary mirror).
 - **Single-platform ONNX Runtime (`onnxruntime-node@1.31.1`)**: Minimal tarballs per OS/Arch (`darwin-arm64`, `win32-x64`, `win32-arm64`, `linux-x64`) with SHA-256 checksums in `runtime-manifest.json`.
 
 ## Upstream Attribution & Licenses
